@@ -1,0 +1,6 @@
+transformers>=4.40
+torch>=2.2
+pillow>=10.0
+matplotlib>=3.8
+datasets>=2.19
+gradio>=4.0

@@ -99,10 +99,12 @@ https://colab.research.google.com/drive/1TwysaUrWrQVKLzoT4XRV3t0qiMJlvwvL?usp=sh
 
 ## 9. Структура проекта
 
+```text
 ├── README.md
 ├── requirements.txt
 ├── notebooks/PlantHealthPractice.ipynb
-└── data/
+└── data/                
+``` 
 
 ## 10. Лицензия и атрибуция
 
